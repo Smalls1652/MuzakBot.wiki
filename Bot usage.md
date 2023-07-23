@@ -28,7 +28,7 @@ Generate share links from another user's message that has a link to a song or al
 
 > ⚠️ **Warning**
 > 
-> If a message has more than one link in it, it will attempt to get links for **all** of the links and make multiple posts.
+> If a message has more than one link in it, it will attempt to get links for **all** of the links and make multiple posts for each link.
 
 ### Example 01
 
