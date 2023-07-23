@@ -26,6 +26,10 @@ App commands can be ran directly on a message posted by yourself or another pers
 
 Generate share links from another user's message that has a link to a song or album.
 
+> ⚠️ **Warning**
+> 
+> If a message has more than one link in it, it will attempt to get links for **all** of the links and make multiple posts.
+
 ### Example 01
 
 A message contains the following:
