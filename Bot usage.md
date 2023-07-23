@@ -1,12 +1,12 @@
-## Slash commands
+# Slash commands
 
 Slash commands can be ran directly from the textbox by adding `/` at the very beginning of the message. 
 
-### `/sharemusic`
+## `/sharemusic`
 
 Generate share links for a song or album.
 
-#### Example
+### Example 01
 
 `/sharemusic url:https://www.youtube.com/watch?v=QdUE9_G94pg`
 
@@ -14,7 +14,7 @@ It will generate the following:
 
 ![Example screenshot of running "/sharemusic url:https://www.youtube.com/watch?v=QdUE9_G94pg"](./.images/examples/sharemusic-example-01.png)
 
-## App commands
+# App commands
 
 App commands can be ran directly on a message posted by yourself or another person. To run it you:
 
@@ -22,11 +22,11 @@ App commands can be ran directly on a message posted by yourself or another pers
 2. Selecting **Apps** in the context menu.
 3. Choosing a command to run.
 
-### Get music share links
+## Get music share links
 
 Generate share links from another user's message that has a link to a song or album.
 
-#### Example
+### Example 01
 
 A message contains the following:
 
