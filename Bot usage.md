@@ -1,5 +1,3 @@
-# Bot usage
-
 ## Slash commands
 
 ### `/sharemusic`
