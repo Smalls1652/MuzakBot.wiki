@@ -14,6 +14,34 @@ It will generate the following:
 
 ![Example screenshot of running "/sharemusic url:https://www.youtube.com/watch?v=QdUE9_G94pg"](./.images/examples/sharemusic-example-01.png)
 
+## `/findsong`
+
+Find a song and share it.
+
+> ⚠️ **Warning**
+> 
+> You **must** select an item in the autocomplete menus.
+
+### Example 01
+
+`/findsong artist-name:Bilmuri song-name:THE VOID APPROACHETH`
+
+![Example animation of running "/findsong artist-name:Bilmuri song-name:THE VOID APPROACHETH"](./.images/examples/findsong-example-01.webp)
+
+## `/findalbum`
+
+Find an album and share it.
+
+> ⚠️ **Warning**
+> 
+> You **must** select an item in the autocomplete menus.
+
+### Example 01
+
+`/findalbum artist-name:Bilmuri album-name:GOBLIN HOURS`
+
+![Example animation of running "/findalbum artist-name:Bilmuri album-name:GOBLIN HOURS"](./.images/examples/findalbum-example-01.webp)
+
 # App commands
 
 App commands can be ran directly on a message posted by yourself or another person. To run it you:
